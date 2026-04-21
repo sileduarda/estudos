@@ -1,6 +1,6 @@
-# Cursos
+# Estudos
 
-print('Olá, seja bem-vindo ao meu repositório de Cursos!') :D
+print('Olá, seja bem-vindo ao meu repositório de Estudos!') :D
 
 Nesse repositório estão todos os projetos e exercícios desenvolvidos nos cursos de programação. Também disponibilizarei meu arquivo de estudos e anotações para auxiliar no aprendizado. 
 
